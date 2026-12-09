@@ -6,7 +6,7 @@ Pod::Spec.new do |spec|
   spec.homepage     = "https://github.com/MailCore/mailcore2"
   spec.license      = { :type => "BSD", :file => "LICENSE" }
   spec.author       = "MailCore Authors"
-  spec.platform     = :osx, "10.8"
+  spec.platform     = :osx, "10.12"
   spec.source       = { :http => "https://d.etpan.org/mailcore2-deps/mailcore2-osx/mailcore2-osx-12.zip", :flatten => true }
   spec.header_dir   = "MailCore"
   spec.requires_arc = false
