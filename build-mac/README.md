@@ -37,22 +37,6 @@ Here you can find [Instructions for install Carthage](https://github.com/Carthag
 
 [![Carthage compatible](https://img.shields.io/badge/Carthage-compatible-4BC51D.svg?style=flat)](https://github.com/Carthage/Carthage)
 
-### CocoaPods ###
-
-MailCore 2 is available on [CocoaPods](http://cocoapods.org/).
-
-**For iOS:**
-```
-pod 'mailcore2-ios'
-```
-
-**For OS X:**
-```
-pod 'mailcore2-osx'
-```
-
-[![CocoaPods Compatible](https://img.shields.io/badge/CocoaPods-compatible-4BC51D.svg?style=flat)](https://github.com/Carthage/Carthage)
-
 ### Binary ###
 
 **For iOS:**
