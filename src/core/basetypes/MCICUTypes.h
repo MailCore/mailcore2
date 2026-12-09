@@ -15,6 +15,9 @@
 
 #ifdef _MSC_VER
 typedef wchar_t UChar;
+#elif defined(__APPLE__)
+// Match the bundled ICU headers and CoreFoundation's UniChar on Apple SDKs.
+typedef uint16_t UChar;
 #elif defined(__cplusplus) && __cplusplus >= 201103L
 typedef char16_t UChar;
 #elif defined(__CHAR16_TYPE__)

@@ -1,5 +1,6 @@
 #import "MCOActiveSyncPrivate.h"
 #import "MCOActiveSyncSettingsResult.h"
+#include "MCActiveSyncSettingsResult.h"
 
 #define nativeType mailcore::ActiveSyncSettingsResult
 MCO_DEFINE_ACTIVE_SYNC_WRAPPER(MCOActiveSyncSettingsResult, mailcore::ActiveSyncSettingsResult)

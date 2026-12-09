@@ -1,0 +1,4 @@
+module MailCore2 {
+    header "MailCore/MCObjC.h"
+    export *
+}

@@ -240,7 +240,6 @@ typedef void (^MCOActiveSyncCompletion)(NSError *error);
 
 + (void) load
 {
-    MCORegisterClass(self, &typeid(mailcore::ActiveSyncSyncOperation));
     MCORegisterClass(self, &typeid(mailcore::ActiveSyncSyncMessagesOperation));
     MCORegisterClass(self, &typeid(mailcore::ActiveSyncMarkMessagesReadOperation));
     MCORegisterClass(self, &typeid(mailcore::ActiveSyncSetMessagesFlaggedOperation));
@@ -281,10 +280,7 @@ typedef void (^MCOActiveSyncCompletion)(NSError *error);
 
     mailcore::ActiveSyncOperation * op = MCO_NATIVE_INSTANCE;
     mailcore::ActiveSyncSyncResult * result = NULL;
-    if (mailcore::ActiveSyncSyncOperation * syncOp = dynamic_cast<mailcore::ActiveSyncSyncOperation *>(op)) {
-        result = syncOp->result();
-    }
-    else if (mailcore::ActiveSyncSyncMessagesOperation * syncMessagesOp = dynamic_cast<mailcore::ActiveSyncSyncMessagesOperation *>(op)) {
+    if (mailcore::ActiveSyncSyncMessagesOperation * syncMessagesOp = dynamic_cast<mailcore::ActiveSyncSyncMessagesOperation *>(op)) {
         result = syncMessagesOp->result();
     }
     else if (mailcore::ActiveSyncMessageMutationOperation * mutationOp = dynamic_cast<mailcore::ActiveSyncMessageMutationOperation *>(op)) {

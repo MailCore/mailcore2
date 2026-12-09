@@ -13,6 +13,12 @@ MailCore 2 provides a simple and asynchronous Objective-C API to work with the e
 
 ## Installation ##
 
+### Swift Package Manager ###
+
+Add this repository as a package dependency and select the `MailCore2` product.
+SwiftPM compiles MailCore2 and its bundled dependency sources for iOS and macOS.
+See [source build and header maintenance instructions](build-spm/README.md).
+
 ### Build for iOS/OSX ###
 
 Read [instructions for iOS/OSX](https://github.com/MailCore/mailcore2/blob/master/build-mac/README.md).

@@ -3,9 +3,9 @@
 //  mailcore2
 //
 
-#ifndef MAILCORE_MCJMAPPART_H
+#ifndef MAILCORE_MCOJMAPPART_H
 
-#define MAILCORE_MCJMAPPART_H
+#define MAILCORE_MCOJMAPPART_H
 
 #import <MailCore/MCOAbstractPart.h>
 

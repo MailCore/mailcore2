@@ -1,0 +1,5 @@
+module MailCoreCTemplate {
+    requires cplusplus
+    header "ctemplate/template.h"
+    export *
+}

@@ -1689,7 +1689,11 @@ static void charactersParsed(void * context,
 
 /* GCS: custom error function to ignore errors */
 static void structuredError(void * userData,
+#if LIBXML_VERSION >= 21200
                             const xmlError * error)
+#else
+                            xmlError * error)
+#endif
 {
     /* ignore all errors */
     (void)userData;

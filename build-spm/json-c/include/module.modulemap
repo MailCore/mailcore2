@@ -1,0 +1,4 @@
+module MailCoreJSONC {
+    header "json-c/json.h"
+    export *
+}

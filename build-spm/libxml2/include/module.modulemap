@@ -1,0 +1,6 @@
+module MailCoreLibXML2 [system] {
+    // Keep the forwarding header textual: the SDK owns the libxml2 module.
+    textual header "libxml/parser.h"
+    link "xml2"
+    export *
+}
