@@ -477,8 +477,7 @@
         "domain-match": [
             "yahoo\\..*",
             "ymail\\.com",
-            "rocketmail\\.com",
-            "xtra\\.co\\.nz"
+            "rocketmail\\.com"
         ],
         "domain-exclude": [
             "yahoo\\.co\\.jp"
@@ -490,6 +489,34 @@
             "sentmail": "Sent",
             "trash": "Trash"
         }
+    },
+    "xtra": {
+        "servers": {
+            "imap": [
+                {
+                    "port": 993,
+                    "hostname": "imap.xtra.co.nz",
+                    "ssl": true
+                }
+            ],
+            "pop": [
+                {
+                    "port": 995,
+                    "hostname": "pop3.xtra.co.nz",
+                    "ssl": true
+                }
+            ],
+            "smtp": [
+                {
+                    "port": 587,
+                    "hostname": "send.xtra.co.nz",
+                    "starttls": true
+                }
+            ]
+        },
+        "domain-match": [
+            "xtra\\.co\\.nz"
+        ]
     },
     "gmail": {
         "servers": {
