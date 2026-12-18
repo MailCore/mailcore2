@@ -93,15 +93,10 @@
                 {
                     "port": 587,
                     "hostname": "smtp.mail.com",
-                    "ssl": true
+                    "starttls": true
                 },
                 {
                     "port": 465,
-                    "hostname": "smtp.mail.com",
-                    "ssl": true
-                },
-                {
-                    "port": 25,
                     "hostname": "smtp.mail.com",
                     "ssl": true
                 }
@@ -157,7 +152,7 @@
                 {
                     "port": 465,
                     "hostname": "smtp.juno.com",
-                    "starttls": true
+                    "ssl": true
                 }
             ]
         },
@@ -1031,14 +1026,14 @@
             "imap": [
                 {
                     "port": 993,
-                    "hostname": "imap.exmail.qq.com",
+                    "hostname": "imap.qq.com",
                     "ssl": true
                 }
             ],
             "smtp": [
                 {
                     "port": 465,
-                    "hostname": "smtp.exmail.qq.com",
+                    "hostname": "smtp.qq.com",
                     "ssl": true
                 }
             ]
